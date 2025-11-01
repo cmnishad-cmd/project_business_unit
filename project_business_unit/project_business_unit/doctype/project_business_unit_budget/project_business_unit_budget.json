@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-01 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "business_unit",
+  "column_break_2",
+  "percentage_complete",
+  "section_break_3",
+  "planned_cost",
+  "planned_billing",
+  "column_break_6",
+  "actual_cost",
+  "billed_amount",
+  "section_break_8",
+  "recognized_revenue",
+  "column_break_10",
+  "deferred_revenue",
+  "wip",
+  "section_break_12",
+  "profit_loss",
+  "column_break_14",
+  "profit_margin_percent"
+ ],
+ "fields": [
+  {
+   "fieldname": "business_unit",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Business Unit",
+   "options": "Business Unit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "percentage_complete",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "% Complete",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_3",
+   "fieldtype": "Section Break",
+   "label": "Budget"
+  },
+  {
+   "fieldname": "planned_cost",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Planned Cost",
+   "reqd": 1
+  },
+  {
+   "fieldname": "planned_billing",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Planned Billing",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_cost",
+   "fieldtype": "Currency",
+   "label": "Actual Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billed_amount",
+   "fieldtype": "Currency",
+   "label": "Billed Amount",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break",
+   "label": "Revenue Recognition"
+  },
+  {
+   "fieldname": "recognized_revenue",
+   "fieldtype": "Currency",
+   "label": "Recognized Revenue",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "deferred_revenue",
+   "fieldtype": "Currency",
+   "label": "Deferred Revenue",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wip",
+   "fieldtype": "Currency",
+   "label": "WIP (Work in Progress)",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break",
+   "label": "Profitability"
+  },
+  {
+   "fieldname": "profit_loss",
+   "fieldtype": "Currency",
+   "label": "Profit/Loss",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "profit_margin_percent",
+   "fieldtype": "Percent",
+   "label": "Profit Margin %",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-01 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Business Unit",
+ "name": "Project Business Unit Budget",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

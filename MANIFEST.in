@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include project_business_unit *.css
+recursive-include project_business_unit *.csv
+recursive-include project_business_unit *.html
+recursive-include project_business_unit *.ico
+recursive-include project_business_unit *.js
+recursive-include project_business_unit *.json
+recursive-include project_business_unit *.md
+recursive-include project_business_unit *.png
+recursive-include project_business_unit *.py
+recursive-include project_business_unit *.svg
+recursive-include project_business_unit *.txt
+recursive-exclude project_business_unit *.pyc
